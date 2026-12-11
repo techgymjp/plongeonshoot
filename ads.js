@@ -149,6 +149,12 @@ window.Ads = (() => {
   // ---------- バナー ----------
   // 操作ボタンと重ならないよう、タイトル画面と結果画面の下中央にだけ出す(プレイ中は隠す)
   const banner = { want: false, state: 'none', busy: false }; // state: none | shown | hidden
+  // バナーの高さだけゲームの画面を縮める(AdMob のポリシー: 広告をコンテンツに重ねない)
+  function setAdSpace(h) {
+    document.documentElement.style.setProperty('--ad-h', `${Math.max(0, Math.ceil(h || 0))}px`);
+    window.dispatchEvent(new Event('resize'));
+  }
+  if (AdMob) AdMob.addListener('bannerAdSizeChanged', (info) => { if (banner.state === 'shown' || banner.want) setAdSpace(info && info.height); });
   function setBanner(want) {
     if (banner.want === want) return;
     banner.want = want;
@@ -167,13 +173,16 @@ window.Ads = (() => {
           await AdMob.resumeBanner();
         }
         banner.state = 'shown';
+        // 高さの通知が来る前でも、標準バナー(高さ 50)ぶんは空けておく
+        if (!parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--ad-h'))) setAdSpace(50);
       } else {
         await AdMob.hideBanner();
         banner.state = 'hidden';
+        setAdSpace(0);
       }
     } catch (e) {
       // 読み込めなかったときは次の機会にやり直す
-      if (target === 'shown') banner.state = 'none';
+      if (target === 'shown') { banner.state = 'none'; setAdSpace(0); }
     }
     banner.busy = false;
     // 待っている間に状態が変わっていたら追いかける
