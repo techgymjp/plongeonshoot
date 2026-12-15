@@ -138,12 +138,12 @@ html, body {
 @media (pointer: coarse) { .keys { display: none; } }
 
 /* ---------- タイトル(言語切り替え) ---------- */
-#langSel { display: flex; gap: 8px; justify-content: center; margin-top: 6px; }
-#langSel .langBtn {
-  font: inherit; font-size: 13px; padding: 5px 14px; border-radius: 16px; cursor: pointer;
-  border: 1px solid rgba(255, 255, 255, .5); background: rgba(0, 0, 0, .45); color: #fff;
+#langSel { display: flex; gap: 6px; justify-content: center; align-items: center; margin-top: 6px; font-size: 15px; }
+#langPick {
+  font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 16px; cursor: pointer;
+  border: 1px solid #ffe14d; background: rgba(0, 0, 0, .55); color: #fff;
 }
-#langSel .langBtn.on { background: rgba(255, 225, 77, .9); border-color: #ffe14d; color: #222; font-weight: bold; }
+#langPick option { color: #222; background: #fff; }
 #title .big-btn { display: block; margin: 12px auto 0; }
 
 /* ---------- 遊び方(別画面) ---------- */

@@ -519,7 +519,7 @@
   }
   function showTitleTexts() {
     $('#titleBest').textContent = t('best.title', { b: game.best });
-    document.querySelectorAll('.langBtn').forEach((b) => b.classList.toggle('on', b.dataset.lang === I18N.lang));
+    $('#langPick').value = I18N.lang;
   }
   // 言語の切り替え(タイトル画面)。表示中の結果画面も出し直す
   function setLang(l) {
@@ -1728,7 +1728,13 @@
   $('#startBtn').addEventListener('click', () => { initAudio(); withInterstitial(startGame); });
   $('#helpBtn').addEventListener('click', openHelp);
   $('#helpBack').addEventListener('click', helpToTitle);
-  document.querySelectorAll('.langBtn').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  for (const [code, name] of I18N.langs) {
+    const o = document.createElement('option');
+    o.value = code; o.textContent = name;
+    $('#langPick').appendChild(o);
+  }
+  $('#langPick').value = I18N.lang;
+  $('#langPick').addEventListener('change', (e) => setLang(e.target.value));
   $('#shareBtn').addEventListener('click', () => { initAudio(); shareResult(); });
   $('#shareCopy').addEventListener('click', copyResult);
   $('#retryBtn').addEventListener('click', () => withInterstitial(startGame));

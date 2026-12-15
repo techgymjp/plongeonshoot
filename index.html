@@ -45,8 +45,8 @@
       <button id="helpBtn" class="sub-btn" data-i18n="btn.help">遊び方</button>
       <p class="best" id="titleBest"></p>
       <div id="langSel">
-        <button class="langBtn" type="button" data-lang="ja">日本語</button>
-        <button class="langBtn" type="button" data-lang="en">English</button>
+        <label for="langPick">🌐</label>
+        <select id="langPick" aria-label="Language"></select>
       </div>
       <!-- web-only -->
       <p id="storeLinks" hidden><a href="https://play.google.com/store/apps/details?id=jp.techgym.plongeonshoot" target="_blank" rel="noopener" data-i18n="title.getAndroid">▶ Android アプリ版を Google Play で入手</a></p>
@@ -109,6 +109,7 @@
 </div>
 </div>
 <script src="vendor/three.min.js"></script>
+<script src="i18n-langs.js"></script>
 <script src="i18n.js"></script>
 <script src="ads-config.js"></script>
 <script src="build-info.js"></script>

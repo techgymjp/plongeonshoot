@@ -1,6 +1,6 @@
 'use strict';
-// ムササビシュート — 日本語 / 英語の文言
-// 端末の言語が日本語なら日本語、それ以外は英語。タイトル画面のボタンで切り替えられ、選んだ言語はブラウザに保存する。
+// ムササビシュート — 文言（日本語・英語はここ、ほかの13言語は i18n-langs.js）
+// 端末の言語に合わせる（対応していない言語は英語）。タイトル画面のメニューで切り替えられ、選んだ言語は保存する。
 window.I18N = (() => {
   const DICT = {
     ja: {
@@ -220,23 +220,37 @@ window.I18N = (() => {
 <p class="keys-only">Shift DASH / Space JUMP / arrows or WASD aim (in the air) / U NORMAL  I LOOP  J L-SPIN  L R-SPIN  K BOUNCE / P or Esc pause / M sound / N NAV</p>`,
     },
   };
-  let lang = 'ja';
-  try {
-    const saved = localStorage.getItem('musasabi.lang');
-    lang = saved || ((navigator.language || 'ja').toLowerCase().startsWith('ja') ? 'ja' : 'en');
-  } catch (e) {
-    lang = (navigator.language || 'ja').toLowerCase().startsWith('ja') ? 'ja' : 'en';
+  Object.assign(DICT, window.I18N_MORE || {});
+  // メニューに出す順と、その言語での名前
+  const LANGS = [
+    ['ja', '日本語'], ['en', 'English'], ['es', 'Español'], ['pt', 'Português'], ['de', 'Deutsch'],
+    ['fr', 'Français'], ['it', 'Italiano'], ['ko', '한국어'], ['zh', '繁體中文'], ['id', 'Bahasa Indonesia'],
+    ['ru', 'Русский'], ['vi', 'Tiếng Việt'], ['tr', 'Türkçe'], ['th', 'ไทย'], ['ar', 'العربية'],
+  ].filter(([c]) => DICT[c]);
+  // 端末の言語から選ぶ（in はインドネシア語の古いコード）
+  function detect() {
+    for (const tag of [].concat(navigator.languages || [], navigator.language || [])) {
+      let c = String(tag).toLowerCase().split(/[-_]/)[0];
+      if (c === 'in') c = 'id';
+      if (DICT[c]) return c;
+    }
+    return 'en';
   }
-  if (!DICT[lang]) lang = 'ja';
+  let lang;
+  try {
+    lang = localStorage.getItem('musasabi.lang');
+  } catch (e) { /* 保存できない環境 */ }
+  if (!lang || !DICT[lang]) lang = detect();
 
   function t(key, vars) {
-    let s = (DICT[lang] && DICT[lang][key]) ?? DICT.ja[key] ?? key;
+    let s = (DICT[lang] && DICT[lang][key]) ?? DICT.en[key] ?? DICT.ja[key] ?? key;
     if (vars) for (const k in vars) s = s.split('{' + k + '}').join(vars[k]);
     return s;
   }
   // data-i18n(文字) / data-i18n-html(HTML) の付いた要素を今の言語にする
   function apply(root = document) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-TW' : lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
     document.title = t('doc.title');
     root.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
     root.querySelectorAll('[data-i18n-html]').forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
@@ -249,5 +263,5 @@ window.I18N = (() => {
     try { localStorage.setItem('musasabi.lang', l); } catch (e) { /* 保存できない環境 */ }
     apply();
   }
-  return { t, apply, set, get lang() { return lang; } };
+  return { t, apply, set, langs: LANGS, get lang() { return lang; } };
 })();
