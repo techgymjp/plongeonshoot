@@ -14,7 +14,7 @@
   const ctx = canvas.getContext('2d');
   const isTouch = window.matchMedia('(pointer: coarse)').matches;
   const t = I18N.t;
-  const SHARE_URL = 'https://techgym.jp/column/claude-code-game-plongeonshoot/';
+  const SHARE_URL = 'https://techgymjp.github.io/plongeonshoot/'; // Web 版(GitHub Pages)
   // Android アプリ(Capacitor)のときだけネイティブの機能を使う。Web 版では何もしない
   const NATIVE = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
   const plugin = (name) => (NATIVE && window.Capacitor.Plugins ? window.Capacitor.Plugins[name] : null);
@@ -612,7 +612,7 @@
     g.fillStyle = '#ff9d3c'; g.font = font(900, 54); g.fillText(t('card.rank', { r: rankOf(game.score) }), 600, 340, 1100);
     g.fillStyle = '#ffffff'; g.font = font(800, 40);
     g.fillText(t('card.line1', { s: game.score, m: game.musaGoals, c: game.bestCombo }), 600, 440, 1100);
-    g.fillStyle = '#fff4e6'; g.font = font(700, 28); g.fillText(t('card.tags'), 600, 585);
+    g.fillStyle = '#fff4e6'; g.font = font(700, 28); g.fillText(t('card.tags'), 600, 585, 1120);
     return new Promise((res) => c.toBlob(res, 'image/png'));
   }
   async function shareResult() {

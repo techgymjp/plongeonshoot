@@ -45,12 +45,12 @@ window.I18N_MORE = {
     "share.text": `🤸¡Metí {g}/{t} en Musasabi Shoot!{p}
 Rango: {r}  PUNTOS {s} ({nav})
 {m} goles de ardilla voladora, mejor racha {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} GOLES",
     "card.rank": "RANGO {r}",
     "card.line1": "PUNTOS {s}   {m} goles musasabi   mejor racha {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "TIRO {n}",
     "msg.spotGk": "{spot} / Arquero: {gk}",
     "msg.whistle": "¡PIIIT!",
@@ -212,12 +212,12 @@ Rango: {r}  PUNTOS {s} ({nav})
     "share.text": `🤸Fiz {g}/{t} no Musasabi Shoot!{p}
 Título: {r}  PONTOS {s} ({nav})
 {m} gols de esquilo-voador, maior sequência {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} GOLS",
     "card.rank": "TÍTULO {r}",
     "card.line1": "PONTOS {s}   {m} gols musasabi   maior sequência {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "ARREMESSO {n}",
     "msg.spotGk": "{spot} / Goleiro: {gk}",
     "msg.whistle": "PIIIT!",
@@ -379,12 +379,12 @@ Título: {r}  PONTOS {s} ({nav})
     "share.text": `🤸Ich habe in Musasabi Shoot {g}/{t} getroffen!{p}
 Rang: {r}  SCORE {s} ({nav})
 {m} Flughörnchen-Tore, beste Serie {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} TORE",
     "card.rank": "RANG {r}",
     "card.line1": "SCORE {s}   {m} Flugtore   beste Serie {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "WURF {n}",
     "msg.spotGk": "{spot} / TW: {gk}",
     "msg.whistle": "PFIFF!",
@@ -546,12 +546,12 @@ Rang: {r}  SCORE {s} ({nav})
     "share.text": `🤸J'ai marqué {g}/{t} dans Musasabi Shoot !{p}
 Rang : {r}  SCORE {s} ({nav})
 {m} buts en écureuil volant, meilleure série {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} BUTS",
     "card.rank": "RANG {r}",
     "card.line1": "SCORE {s}   {m} buts musasabi   meilleure série {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "TIR {n}",
     "msg.spotGk": "{spot} / Gardien : {gk}",
     "msg.whistle": "PRRRT !",
@@ -713,12 +713,12 @@ Rang : {r}  SCORE {s} ({nav})
     "share.text": `🤸Ho segnato {g}/{t} in Musasabi Shoot!{p}
 Grado: {r}  SCORE {s} ({nav})
 {m} gol da scoiattolo volante, serie migliore {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} GOL",
     "card.rank": "GRADO {r}",
     "card.line1": "SCORE {s}   {m} gol in volo   serie migliore {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "TIRO {n}",
     "msg.spotGk": "{spot} / PORT.: {gk}",
     "msg.whistle": "FISCHIO!",
@@ -880,12 +880,12 @@ Grado: {r}  SCORE {s} ({nav})
     "share.text": `🤸무사사비 슛에서 {g}/{t}골!{p}
 칭호: {r}  SCORE {s} ({nav})
 무사사비로 {m}골, 최대 {c}연속 골
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "무사사비 슛 ({nav})",
     "card.goals": "{g} / {t} 골",
     "card.rank": "칭호 {r}",
     "card.line1": "SCORE {s}   무사사비 {m}골   최대 {c}연속",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "{n}번째 슛",
     "msg.spotGk": "{spot} / GK: {gk}",
     "msg.whistle": "삑!",
@@ -1047,12 +1047,12 @@ Grado: {r}  SCORE {s} ({nav})
     "share.text": `🤸我在鼯鼠射門進了 {g}/{t} 球！{p}
 稱號：{r}  SCORE {s}（{nav}）
 鼯鼠射門進 {m} 球・最多連進 {c} 球
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "鼯鼠射門（{nav}）",
     "card.goals": "{g} / {t} 進球",
     "card.rank": "稱號 {r}",
     "card.line1": "SCORE {s}　鼯鼠 {m} 球　最多連進 {c} 球",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "第 {n} 球",
     "msg.spotGk": "{spot} ／ 守門員：{gk}",
     "msg.whistle": "嗶！",
@@ -1214,12 +1214,12 @@ Grado: {r}  SCORE {s} ({nav})
     "share.text": `🤸Aku mencetak {g}/{t} gol di Musasabi Shoot!{p}
 Peringkat: {r}  SKOR {s} ({nav})
 {m} gol tupai terbang, rentetan terbaik {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} GOL",
     "card.rank": "PERINGKAT {r}",
     "card.line1": "SKOR {s}   {m} gol terbang   rentetan terbaik {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "TEMBAKAN {n}",
     "msg.spotGk": "{spot} / Kiper: {gk}",
     "msg.whistle": "PRIIIT!",
@@ -1381,12 +1381,12 @@ Peringkat: {r}  SKOR {s} ({nav})
     "share.text": `🤸Я забил {g}/{t} в Musasabi Shoot!{p}
 Звание: {r}  SCORE {s} ({nav})
 Голов «белкой-летягой»: {m}, лучшая серия: {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} ГОЛОВ",
     "card.rank": "ЗВАНИЕ {r}",
     "card.line1": "SCORE {s}   в полёте: {m}   серия: {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "БРОСОК {n}",
     "msg.spotGk": "{spot} / ВР: {gk}",
     "msg.whistle": "ФЬЮТЬ!",
@@ -1548,12 +1548,12 @@ Peringkat: {r}  SKOR {s} ({nav})
     "share.text": `🤸Mình ghi {g}/{t} bàn trong Musasabi Shoot!{p}
 Danh hiệu: {r}  SCORE {s} ({nav})
 {m} bàn MUSASABI, chuỗi dài nhất {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} BÀN",
     "card.rank": "DANH HIỆU {r}",
     "card.line1": "SCORE {s}   {m} bàn MUSASABI   chuỗi dài nhất {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "CÚ NÉM {n}",
     "msg.spotGk": "{spot} / Thủ môn: {gk}",
     "msg.whistle": "TUÝT!",
@@ -1715,12 +1715,12 @@ Danh hiệu: {r}  SCORE {s} ({nav})
     "share.text": `🤸Musasabi Shoot'ta {g}/{t} gol attım!{p}
 Rütbe: {r}  SKOR {s} ({nav})
 {m} uçan sincap golü, en uzun seri {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} GOL",
     "card.rank": "RÜTBE {r}",
     "card.line1": "SKOR {s}   {m} uçan gol   en uzun seri {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "ŞUT {n}",
     "msg.spotGk": "{spot} / Kaleci: {gk}",
     "msg.whistle": "DÜÜT!",
@@ -1882,12 +1882,12 @@ Rütbe: {r}  SKOR {s} ({nav})
     "share.text": `🤸ฉันยิงเข้า {g}/{t} ลูกใน Musasabi Shoot!{p}
 ระดับ: {r}  SCORE {s} ({nav})
 ประตูแบบกระรอกบิน {m} ลูก ยิงเข้าติดกันสูงสุด {c} ลูก
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} ประตู",
     "card.rank": "ระดับ {r}",
     "card.line1": "SCORE {s}   กระรอกบิน {m} ลูก   ติดกันสูงสุด {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "ลูกที่ {n}",
     "msg.spotGk": "{spot} / โกล์: {gk}",
     "msg.whistle": "ปรี๊ด!",
@@ -2049,12 +2049,12 @@ Rütbe: {r}  SKOR {s} ({nav})
     "share.text": `🤸سجّلت {g}/{t} في Musasabi Shoot!{p}
 الرتبة: {r}  SCORE {s} ({nav})
 {m} أهداف بأسلوب السنجاب الطائر، وأطول سلسلة {c}
-#MusasabiShoot #Handball #ClaudeCode`,
+#MusasabiShoot #Handball #ClaudeCode #techgym`,
     "card.head": "MUSASABI SHOOT ({nav})",
     "card.goals": "{g} / {t} أهداف",
     "card.rank": "الرتبة {r}",
     "card.line1": "SCORE {s}   أهداف طائرة {m}   أطول سلسلة {c}",
-    "card.tags": "#MusasabiShoot #Handball #ClaudeCode",
+    "card.tags": "#MusasabiShoot #Handball #ClaudeCode #techgym",
     "msg.shotN": "تسديدة {n}",
     "msg.spotGk": "{spot} / الحارس: {gk}",
     "msg.whistle": "صفّارة!",

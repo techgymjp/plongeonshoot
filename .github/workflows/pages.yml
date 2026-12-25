@@ -1,0 +1,57 @@
+name: Web (GitHub Pages)
+
+# 既定ブランチへの push（と手動実行）で、Web 版（npm run build → www/）を GitHub Pages に公開する。
+# 公開先：https://techgymjp.github.io/plongeonshoot/
+# Vercel のプロジェクトは消さない（Google Play・AdMob に登録済みの URL が Vercel を指しているため）
+on:
+  push:
+    branches: [claude/beautiful-mendel-4bbwr9]
+    paths:
+      - 'index.html'
+      - '*.js'
+      - '*.css'
+      - 'manifest.json'
+      - 'vendor/**'
+      - 'assets/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
