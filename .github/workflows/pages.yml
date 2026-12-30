@@ -11,6 +11,7 @@ on:
       - '*.js'
       - '*.css'
       - 'manifest.json'
+      - 'ogp.jpg'
       - 'vendor/**'
       - 'assets/**'
       - 'scripts/**'

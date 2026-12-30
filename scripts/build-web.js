@@ -18,6 +18,8 @@ for (const item of [
   if (fs.existsSync(src)) fs.cpSync(src, path.join(out, item), { recursive: true });
 }
 const app = process.env.APP_BUILD === '1';
+// Web 版だけ: X などでシェアしたときのカード画像
+if (!app && fs.existsSync(path.join(root, 'ogp.jpg'))) fs.copyFileSync(path.join(root, 'ogp.jpg'), path.join(out, 'ogp.jpg'));
 if (app) {
   const strip = {
     '.html': /[ \t]*<!-- web-only -->[\s\S]*?<!-- \/web-only -->[ \t]*\n?/g,
